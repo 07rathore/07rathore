@@ -31,13 +31,13 @@
 ```python
 class AyushRathore:
     def __init__(self):
-        self.role          = "B.Tech CSE (AI) — 3rd Year @ MCE, Motihari"
+        self.role          = "B.Tech CSE (AI) — 2nd Year @ MCE, Motihari"
         self.batch         = "2024 – 2028 (BEU, Bihar)"
-        self.focus_now     = ["GATE CS 2028 prep", "Internship hunt", "Strengthening React + FastAPI fundamentals"]
+        self.focus_now     = ["GATE CS 2027/28 prep", "Internship hunt", "AI/ML projects"]
         self.also_into     = ["Arduino/IoT", "video editing", "UI/graphic design", "hackathon prototyping"]
         self.off_duty      = ["guitar", "boxing & MMA", "sketching", "poetry", "philosophy", "geopolitics"]
         self.philosophy    = ["Nietzsche", "Kafka", "Osho", "Robert Greene"]
-        self.weapons       = ["Python", "C++", "Java", "React", "FastAPI", "GenAI APIs"]
+        self.weapons       = ["Python", "C++", "Java", "React", "GenAI APIs"]
         self.guilty_habit  = "starting 5 things, finishing 2 — actively fixing this 🔧"
 
     def self_summary(self):
