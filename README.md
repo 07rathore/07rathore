@@ -282,7 +282,7 @@ Built in 24 hours at **Byte Quest**, hosted by GFG.
 
 <img src="https://img.shields.io/badge/COA-65%25-38bdf8" />
 <img src="https://img.shields.io/badge/DBMS-45%25-f97316" />
-<img src="https://img.shields.io/badge/DSA%20(LeetCode)-30%25-22c55e" />
+<img src="https://img.shields.io/badge/DSA%20(LeetCode)-Started25-22c55e" />
 
 </div>
 
