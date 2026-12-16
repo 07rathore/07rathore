@@ -33,7 +33,7 @@ class AyushRathore:
         self.batch         = "2024 – 2028 (BEU, Bihar)"
         self.focus_now     = ["GATE CS 2028 prep", "Internship hunt", "Strengthening React + FastAPI fundamentals"]
         self.also_into     = ["Arduino/IoT", "video editing", "UI/graphic design", "hackathon prototyping"]
-        self.off_duty      = ["guitar", "boxing & MMA", "sketching", "poetry", "philosophy", "geopolitics"]
+        self.off_duty      = ["Music", "boxing & MMA", "sketching", "poetry", "philosophy", "geopolitics"]
         self.philosophy    = ["Nietzsche", "Kafka", "Osho", "Robert Greene"]
         self.weapons       = ["Python", "C++", "Java", "React", "FastAPI", "GenAI APIs"]
         self.guilty_habit  = "starting 5 things, finishing 2 — actively fixing this 🔧"
@@ -252,7 +252,7 @@ Built in 24 hours at **Byte Quest**, hosted by GFG.
 
 <div align="center">
 
-### ✍️ Random Dev Quote
+### ✍️ Dev Quote
 <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight"/>
 
 </div>
